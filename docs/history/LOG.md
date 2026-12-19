@@ -4,6 +4,14 @@ Newest first. Entries are written by the docs steward (see the steward link in
 NOW.md) and by humans doing the same job by hand. Nothing in this file
 describes current behaviour; NOW.md and the state doc do.
 
+## 2026-12-19
+
+- reconciled `NOW.md`: re-stamped `as_of` and `head` (canon syncs #427, #430, #432 and #435 touched only `AGENTS.md`, no behaviour), cut "Where it is right now" back to eight bullets, and dated the open readback line.
+- rolled from NOW.md: bullets more than 30 days old (the steward's window):
+  - 2026-10-15 **OpenAI chat storage is switched off.** PR #398, "Disable storage for OpenAI Chat Completions", sets the privacy fix in `supabase/functions/_shared/openai-utils.ts` and binds the privacy functions to the configured project. Merged; no deployment readback is recorded here.
+  - 2026-10-23 **The North Star now has a number, a weekly ladder and an urgency rating.** Ruling (Krish, 2026-10-23): every repository chases one aggressive number on a weekly ladder, and urgency U1 to U5 sets its intensity. The number and ladder are in `project-documentation/NORTH_STAR.md`. Contract: ai-harness `contract/north-star-metric.md`.
+  - 2026-11-14 **Fireflies removed from Ctrl.** The decision engine's spec, the hand-run guide, the transcripts leaf and the decision-engine function no longer offer it; a guarded migration (20261114120000) drops 'fireflies' from decision_cases.source. Merging adds the file and applies nothing (172 migrations in the repository). PR #425.
+
 ## 2026-11-14
 
 - reconciled `NOW.md`: re-stamped `as_of` and `head`, merged the Documentation bullet out of "Where it is right now" (the 2026-09-07 archive move is already logged above), and added the 2026-09-08 to 2026-10-15 changes from commit messages.
