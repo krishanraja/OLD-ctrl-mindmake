@@ -121,7 +121,7 @@ Use focused tests while iterating, then run the applicable full gates. Start `np
 
 ## Release safety
 
-- Frontend releases flow through a pull request to `main`; Vercel is Git-connected.
+- While the app was live, frontend releases flowed through a pull request to `main` and a Git-connected Vercel project. No deployment is recorded after 16 November 2026.
 - Edge Functions deploy independently and must preserve the auth contract in `supabase/config.toml`.
 - Canonical production has historical migration-ledger drift, so the ledger cannot tell you what is applied. Verify by object readback instead, per [release state](./docs/current/release-state.md#applied-migration-state-and-why-the-ledger-is-not-the-answer). Never run a blanket production `supabase db push`.
 - Scheduled prewarm and delivery use a Vault-backed cron secret, not a database service-role setting.

@@ -40,6 +40,7 @@ Objection it answers: "He talks about AI. Has he shipped anything a customer cou
 - **The old address is something else now.** `makeyourmindup.ai` serves the Make Your Mind Up publication (read 2026-12-21).
 - **Pricing is withdrawn.** The Free and $49 Edge Pro tiers in this repository are not on sale and are not CTRL's price today.
 - **The backend was not checked.** The Supabase project is shared with other Mindmake surfaces, so a function or scheduled job listed here may still run. Establish who owns it before touching it.
+- **No site build follows a merge here.** GitHub's last recorded deployment is from 16 November 2026, and the merges to `main` after that day started none (read 2026-12-21).
 - **A copy of an old preview is still public** at https://krishanraja.github.io/OLD-ctrl-mindmake/ (read 2026-12-21).
 
 ## What changed recently
