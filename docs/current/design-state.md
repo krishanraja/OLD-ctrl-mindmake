@@ -4,6 +4,8 @@ Status: Current
 Owner: Mindmaker
 Last verified: 2026-08-21 against the released positioning and data-class change
 
+> **Retired.** This is the earlier CTRL, no longer served since 16 November 2026. CTRL today is a different codebase at https://ctrl.mindmake.co. This page describes it as last verified above. [Status](../../NOW.md)
+
 This is the single resumable state route for material CTRL interface work. Product and architecture truth remain in the other `docs/current/` documents. Accepted product decisions remain in `project-documentation/DECISIONS_LOG.md`.
 
 ## Current phase

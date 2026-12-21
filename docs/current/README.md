@@ -4,6 +4,8 @@ Status: Current
 Owner: Mindmaker
 Last verified: 2026-09-08 against the integrated release-candidate source tree, the live G16 Brain-substrate readback and the 2026-09-05 trust-containment readback. Every document listed below was checked to exist and carry its class header.
 
+> **Retired.** This is the earlier CTRL, no longer served since 16 November 2026. CTRL today is a different codebase at https://ctrl.mindmake.co. This page describes it as last verified above. [Status](../../NOW.md)
+
 This directory is the shortest reliable path from product intent to safe operation. It describes CTRL as it exists now. Git history and the dated project records explain how it arrived here.
 
 ## Emergency containment snapshot

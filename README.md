@@ -1,15 +1,16 @@
-# CTRL by Mindmaker
+# CTRL by Mindmaker (earlier app, retired)
 
-Status: Current
+Status: Retired
+
+> **Retired.** This is the earlier CTRL, no longer served since 16 November 2026. CTRL today is a different codebase at https://ctrl.mindmake.co. Nothing here is on sale and no work is under way; it restarts only if Krish reopens it. Everything below describes the app as it last ran, on the dates shown. [Status](./NOW.md)
 
 > A quieter way through AI.
 
 CTRL is a calm AI briefing and decision partner for founders and small-team CEOs building the AI-native version of their business. Make Your Mind Up is its warm, one-question-at-a-time intake. The interface stays small while curation, memory, evidence, delivery, and AI orchestration do the heavy lifting.
 
-Production: [makeyourmindup.ai](https://makeyourmindup.ai)
-Product: CTRL
-Repository: `krishanraja/mm-ctrl`
-Last verified: 2026-09-08 against live Supabase Brain-substrate and containment readback, plus the integrated release-candidate source tree. The public frontend remains on its earlier production baseline until PR #374 is merged and its Vercel deployment is verified.
+Former production address: `makeyourmindup.ai`, which now serves the Make Your Mind Up publication
+Repository: `krishanraja/OLD-ctrl-mindmake` (formerly `mm-ctrl` and `mindmake-ctrl`)
+Last verified: 2026-09-08 against live Supabase Brain-substrate and containment readback, plus the integrated release-candidate source tree. These readings predate the retirement and have not been repeated.
 
 ## Start here
 

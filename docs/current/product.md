@@ -4,6 +4,8 @@ Status: Current
 Owner: Mindmaker
 Last verified: 2026-09-05 for emergency public-entry availability against production containment release `trust-containment-2026-09-05`, its production database readback, and branch commit `7c48e6fc3f33fff0baa3ce0029f95e38381da258` for the pending recovery copy. The remaining product contract was last verified on 2026-08-20 against production application baseline `b5770194b4646302f47e36655e389f7ec2eb43f8`, `src/router.tsx`, and the deployed Blind Spot contracts
 
+> **Retired.** This is the earlier CTRL, no longer served since 16 November 2026. CTRL today is a different codebase at https://ctrl.mindmake.co. This page describes it as last verified above. [Status](../../NOW.md)
+
 CTRL is a calm AI decision partner for founders and small-team CEOs building the AI-native version of their business. Make Your Mind Up is its warm public intake. The product lives at [makeyourmindup.ai](https://makeyourmindup.ai).
 
 ## Current public-entry availability

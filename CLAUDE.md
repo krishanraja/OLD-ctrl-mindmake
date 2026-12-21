@@ -2,9 +2,9 @@
 
 # CTRL coding instructions
 
-Status: Current
+Status: Retired on 16 November 2026. Push nothing here until Krish reopens it; CTRL today is a different codebase at `https://ctrl.mindmake.co`.
 
-CTRL is a Vite React application with a Supabase backend. Make Your Mind Up is its public intake; the product and canonical host are CTRL at `https://makeyourmindup.ai`.
+This earlier CTRL is a Vite React application with a Supabase backend, shared with other live surfaces.
 
 Read [`AGENTS.md`](./AGENTS.md) first: it points at `NOW.md` for current state and carries the cross-repository Krish canon on approval, verification, secrets and destructive actions. The rules in this file outrank the canon on anything specific to CTRL.
 

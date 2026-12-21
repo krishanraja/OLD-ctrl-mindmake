@@ -1,11 +1,11 @@
 ---
-repo: krishanraja/mm-ctrl
-product: CTRL by Mindmake
-as_of: 2026-11-14
+repo: krishanraja/OLD-ctrl-mindmake
+product: CTRL by Mindmake (earlier app, retired)
+as_of: 2026-12-21
 head: cba7302
 head_scope: canon sync after the OpenAI storage fix and the synthetic Brain lab
-lifecycle: live
-production_url: https://makeyourmindup.ai
+lifecycle: archived
+production_url: none
 state_doc: docs/current/release-state.md
 history_log: docs/history/LOG.md
 truth_files: [public/.well-known/product.json]
@@ -13,15 +13,15 @@ authority_order: [executable code, database readback, deployment readback, src/r
 steward: https://github.com/krishanraja/ai-harness/blob/main/docs/steward/RUNBOOK.md
 never_publish: [any login or credential or the address of the test account, the Supabase project id, secret names such as the cron secret and the video studio export token, the old $9 and $29 prices and any annual price or discount or bundle, customer counts or revenue or conversion or retention or ROI figures, any Personal Memory or briefing or decision or Blind Spot content, a security certification not named in the compliance records]
 ---
-# CTRL by Mindmake: where it is right now
+# CTRL by Mindmake (earlier app, retired): where it is right now
 
 ## What it is
 
-CTRL is a calm AI briefing and decision partner for founders and small-team CEOs building the AI-native version of their business, live at `makeyourmindup.ai` with a Free tier and a $49 a month Edge Pro tier. Make Your Mind Up is its public intake, one question at a time. Four surfaces do the work: Today (a small set of corroborated AI signals ranked against the leader's real priorities, as a short read or listen), Decide (a real call weighed against live evidence, with the judgement left to the leader), Blind Spot (one private, evidence-anchored read and one small experiment) and Memory (owner-scoped, correctable, portable context the leader can export to any AI tool). It is a Vite React app on Vercel with Supabase behind it, sharing one Supabase project with other Mindmake surfaces. The product contract is one person, one account: no seats, no admin console, no SSO, no meeting recording (`project-documentation/DECISIONS_LOG.md`, Decision 82). The repository's own docs still carry the earlier "Mindmaker" name; see "What is waiting on Krish".
+This is the retired first version of CTRL, a calm AI briefing and decision partner for founders and small-team CEOs, kept as a record. It ran at `makeyourmindup.ai` until 16 November 2026 with a Free tier and a $49 a month Edge Pro tier. Make Your Mind Up was its public intake, one question at a time. Four surfaces did the work: Today (a small set of corroborated AI signals ranked against the leader's real priorities, as a short read or listen), Decide (a real call weighed against live evidence, with the judgement left to the leader), Blind Spot (one private, evidence-anchored read and one small experiment) and Memory (owner-scoped, correctable, portable context the leader can export to any AI tool). It was a Vite React app on Vercel with Supabase behind it, sharing one Supabase project with other Mindmake surfaces. The product contract was one person, one account: no seats, no admin console, no SSO, no meeting recording (`project-documentation/DECISIONS_LOG.md`, Decision 82). The repository's own docs still carry the earlier "Mindmaker" name.
 
 ## Who it is for and why it matters for Mindmake
 
-CTRL's own buyer is the AI-active founder or small-team CEO (`public/.well-known/product.json`, `icp`). For the room_face buyer in `control-center/docs/ICP.md`, a senior leader at a PE or VC backed media, adtech, publishing or data business who is quietly behind on what is coming, CTRL is not the pitch: the `mm_ctrl_buyer` lane is parked (ICP.md, 2026-09-07). CTRL is the proof. It shows that the person offering to help them run a business on AI has built, shipped and operates a paid AI product alone, holds other people's data carefully, and writes down what broke.
+This version's buyer was the AI-active founder or small-team CEO (`public/.well-known/product.json`, `icp`). For the room_face buyer in `control-center/docs/ICP.md`, a senior leader at a PE or VC backed media, adtech, publishing or data business who is quietly behind on what is coming, CTRL is not the pitch: the `mm_ctrl_buyer` lane is parked (ICP.md, 2026-09-07). CTRL is the proof. It shows that the person offering to help them run a business on AI built, shipped and ran a paid AI product alone, held other people's data carefully, and wrote down what broke.
 
 Angles a writer can use without asking Krish, each with its pointer:
 
@@ -30,34 +30,28 @@ Angles a writer can use without asking Krish, each with its pointer:
 - **Enterprise exposure comes from the data, so the frame is held structurally.** The moment a leader voices an unannounced deal or a judgement about a colleague, the product holds confidential information. The answer was product contract, not positioning: no seats, no SSO, nothing an IT administrator has to approve (commit `962d0e8`, Decision 82).
 - **The trust page names what is missing.** `/trust` lists controls in place, in progress and absent, and says there is no SOC 2 report and no ISO 27001 certificate (PR #370).
 
-Objection it answers: "He talks about AI. Has he shipped anything a customer pays for and kept it honest?" Here is the product, with its failures in the changelog.
+Objection it answers: "He talks about AI. Has he shipped anything a customer could pay for and kept it honest?" Here is the record, with its failures in the changelog. Never present it as a product someone can use today.
 
-## Where it is right now (as of 2026-11-14)
+## Where it is right now (as of 2026-12-21)
 
-<!-- north-star-state {"week_of":"2026-11-02","week_target":3,"current":0,"current_as_of":"2026-11-02","current_source":"Supabase ctrl: north_star_flywheel view (flywheel_users), read by Control Center","urgency":5,"urgency_reason":"under 40% of the week's target two weeks running (0% now)"} --> **North Star number: U5, stalled.** Flywheel leaders this week (at least 5 brain facts and a decision weighed in the last 7 days): 0, against 3 this week, on the way to 1,000 by 29 March 2027. Everything else pauses unless it moves the number.
+<!-- north-star-state {"week_of":"2026-11-02","week_target":3,"current":0,"current_as_of":"2026-11-02","current_source":"Supabase ctrl: north_star_flywheel view (flywheel_users), read by Control Center","urgency":5,"urgency_reason":"under 40% of the week's target two weeks running (0% now)"} --> **North Star number: no push, because this product is retired.** The last reading was 0 flywheel leaders on 2 November 2026, against 3 for that week. It is kept as history. The number block still says `active`; only Krish can mark it paused.
 
-- **Live** at `makeyourmindup.ai`. The exact G16 application release is `860dea0`, Vercel `dpl_2JFRfmZRzUvxbdwXqLunG3eubTgc`, READY and PROMOTED from that SHA (`docs/current/release-state.md`). Answer-only publishing and documentation receipts may advance `main` and create newer deployment IDs without changing this G16 receipt.
-- **Edge Functions:** 115 directories in the tree. 114 confirmed deployed and ACTIVE by management API readback on 2026-08-21. `live-headlines` version 48 deployed and verified against cache readback on 2026-09-02 (476 items, 473 classified, 12 `damage` dropped). Two changes have no deployment readback recorded here: `video-radar-export` (PR #371, 2026-08-28) and the rolling-window merge (PR #375, `edd9045`).
-- **Tests:** production `main` passes 945 tests in 60 files, with zero new type errors against the 94-error legacy baseline. CI runs docs, standards, tests, typecheck, build and changed-file lint on every push.
-- **Living Brain substrate:** 11 additive production tables are live, empty and disconnected from customer paths. Forced RLS, non-anonymous workspace membership, exact-audience grants and authenticated read-only ACLs protect them. A service-side write adapter and writable multi-identity behavioural test remain future work (`project-documentation/ctrl-evolution/g16-workspace-audience-canary.md`).
-- **Scheduled work:** twelve pg_cron jobs active at the 2026-08-20 readback, including the nightly `retention-cleanup` added that day (release state, "Scheduled work actually running").
-- **Pricing:** Free, and Edge Pro at $49 monthly. Canonical in `supabase/functions/_shared/edge-pricing.ts`; `public/.well-known/product.json` mirrors it and `npm run docs:check` fails if they disagree.
-- **Compliance:** controls in place are listed at `/trust` and in `project-documentation/compliance/`; no SOC 2 report, no ISO 27001 certificate, HIPAA out of scope.
-- **Waiting on evidence, not code:** deployment of `video-radar-export` and of the PR #375 change. Deployment of the work merged since 2026-09-08 (the synthetic lab route, the gather record tables, the OpenAI storage change) is unverified here; read `docs/current/release-state.md`.
+- **Retired.** The earlier CTRL stopped being served on 16 November 2026, and Krish excluded this repository from the fleet map on 24 November 2026. CTRL today is a different codebase at https://ctrl.mindmake.co.
+- **The old address is something else now.** `makeyourmindup.ai` serves the Make Your Mind Up publication (read 2026-12-21).
+- **Pricing is withdrawn.** The Free and $49 Edge Pro tiers in this repository are not on sale and are not CTRL's price today.
+- **The backend was not checked.** The Supabase project is shared with other Mindmake surfaces, so a function or scheduled job listed here may still run. Establish who owns it before touching it.
+- **A copy of an old preview is still public** at https://krishanraja.github.io/OLD-ctrl-mindmake/ (read 2026-12-21).
 
 ## What changed recently
 
-- 2026-10-15 **OpenAI chat storage is switched off.** PR #398, "Disable storage for OpenAI Chat Completions", sets the privacy fix in `supabase/functions/_shared/openai-utils.ts` and binds the privacy functions to the configured project. Merged; no deployment readback is recorded here.
-- 2026-10-23 **The North Star now has a number, a weekly ladder and an urgency rating, so every session knows how far behind it is and how hard to push.** Ruling (Krish, 2026-10-23): every repository chases one aggressive number on a weekly ladder, and urgency U1 to U5 sets its intensity. The number and ladder are in `project-documentation/NORTH_STAR.md`; where it stands is the first line under "Where it is right now". Contract: ai-harness `contract/north-star-metric.md`.
+- 2026-12-21 The README, entry files, NOW.md and current docs now say first that this product is retired, because they still sent readers to a live app that no longer exists. Earlier entries are in `docs/history/LOG.md`.
 
 ## What is next and what is waiting on Krish
 
-- Next engineering gate: one designated synthetic Brain workspace, a server-side encrypted write adapter, the committed multi-identity database suite on a writable non-customer connection, and a read-only projection before any approved Brain UI consumes real substrate data.
-- Waiting on Krish: a deployment readback for `video-radar-export` and the PR #375 change, then a line in `docs/current/release-state.md`.
-- Waiting on Krish: the product name. The fleet calls this "CTRL by Mindmake"; the repo's README title, `product.json` (`legal_entity`, `parent` link) and compliance pack say "Mindmaker". The steward does not change names or commercial claims.
-- Waiting on Krish: whether the corpus and course material archived today (the `doc-*`, syllabus and `DECISIONING CORPUS` files) belongs in another repository, and whether `docs/CTRL-BRAIN-ARCHITECTURE.md` (now in history) should be re-headed as a Reference for the brain migrations that cite it.
-- Waiting on Krish: three uploaded files outside the steward allowlist, `docs/_INTERROGATION_RESULTS.json`, `docs/check-standards.mjs` and `docs/ctrl-wordmark.png`.
-- North Star check (2026-10-23): holds.
+- Next (2026-12-21): none while the repository is retired. Work restarts only if Krish reopens it.
+- Left as they were: the unapplied-as-recorded migration `20261114120000`, the missing deployment readbacks for `video-radar-export` and PR #375, the product name question and the archive questions. They are listed in full in `docs/history/LOG.md` under 2026-12-21 and need no action while this is retired.
+- Open pull request on 2026-12-21: #434, a steward fallback from 20 November that failed its validator. It closes when a later steward run lands, or when Krish closes it.
+- North Star check (2026-12-21): recalibration proposed. The product is retired, so its number should be marked paused; Krish decides.
 
 ## Read next
 
@@ -72,6 +66,7 @@ Objection it answers: "He talks about AI. Has he shipped anything a customer pay
 
 ## Do not trust
 
+- Any present-tense "live", price, host or release claim in `docs/current/`, `project-documentation/` or `public/.well-known/product.json`: each was true on its own verification date and stopped being true when this version was retired on 16 November 2026.
 - Anything under `docs/history/2026-09-07-*` (64 files): the 2026-09-04 upload, classed Historical today. Surface maps (`app-*`), intelligence distillations (`intel-*`, `_INTELLIGENCE-LAYER`), Phase 0 specs and Phase 1 dead-code manifests describe the June 2026 app on the retired `ctrl.themindmaker.ai` host and are replaced by `docs/current/`. `GTM-PLAN` and `doc-icp` carry retired positioning and prices; `docs/current/commercial.md` wins. `CTRL-BUILD-ROADMAP` and `CTRL-CORPUS` were unlabelled copies of the Historical files in `project-documentation/`. `LLM_CRITICAL_THINKING_TRAINING` duplicates the manual that ships with `ai-generate`. The six `md*.md` files were untitled research dumps. The banner on each names its replacement.
 - The revisions of `docs/AGENTIC_UI_TESTING.md`, `BRIEFING_GENERATION_HISTORY.md`, `CTRL-SYSTEM-SPEC.md`, `CURATION-SYSTEM-SPEC.md`, `ENRICHMENT-CONVERGENCE.md`, `HARNESS-CHAIN-STATE.md`, `KIT-REDESIGN-SPEC.md`, `MAIN-APP-POLISH-SPEC.md` and `PORTFOLIO-HIVE-MIND.md` at commit `8174677`: headers stripped, overlay restored. The 2026-08-20 revisions are back in place since 2026-09-07.
 - `docs/current/architecture.md` before 2026-09-07: it said `backfill-pseudonymise` was undeployed and counted 177 functions; both were superseded by the 2026-08-21 release. `CHANGELOG.md` before 2026-09-07 had no entry for PRs #371 and #375.
