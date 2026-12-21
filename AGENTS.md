@@ -12,6 +12,8 @@ This repository's North Star is [`project-documentation/NORTH_STAR.md`](project-
 - Only Krish changes it.
 <!-- north-star:end -->
 
+**This repository is retired** (served until 16 November 2026, excluded from the fleet map by Krish on 24 November 2026). The North Star above is kept as history: push nothing here until Krish reopens it.
+
 Read `NOW.md` first.
 
 Rules: `CLAUDE.md`, `project-documentation/AGENT_BRIEFING.md`.

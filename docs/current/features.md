@@ -4,6 +4,8 @@ Status: Current
 Owner: Mindmaker
 Last verified: 2026-09-08 against live Supabase containment readback, the Vercel frontend baseline, `src/router.tsx`, and plan constants
 
+> **Retired.** This is the earlier CTRL, no longer served since 16 November 2026. CTRL today is a different codebase at https://ctrl.mindmake.co. This page describes it as last verified above. [Status](../../NOW.md)
+
 This inventory distinguishes the user-facing product from supporting and nested harnesses. It does not treat every route or Edge Function as a feature.
 
 ## Primary capabilities

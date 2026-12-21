@@ -4,6 +4,8 @@ Status: Current index
 Owner: Mindmaker
 Last verified: 2026-09-05
 
+> **Retired.** This is the earlier CTRL, no longer served since 16 November 2026. CTRL today is a different codebase at https://ctrl.mindmake.co. [Status](../NOW.md)
+
 The canonical current set lives in [`docs/current/`](../docs/current/README.md). This directory contains commercial context, operating references, compliance records, decisions, and history.
 
 ## Current authority path
