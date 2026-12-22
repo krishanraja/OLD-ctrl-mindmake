@@ -10,6 +10,7 @@
 import { serve } from 'https://deno.land/std@0.168.0/http/server.ts';
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
 import { isCronRequest, isServiceRequest } from '../_shared/service-request.ts';
+import { recordRetentionRun } from '../_shared/retention-audit.ts';
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -99,9 +100,8 @@ serve(async (req) => {
     } else {
       const { count: cacheCount, error: cacheError } = await supabase
         .from('ai_response_cache')
-        .delete()
-        .lt('expires_at', cacheExpiry)
-        .select('*', { count: 'exact', head: true });
+        .delete({ count: 'exact' })
+        .lt('expires_at', cacheExpiry);
       results.expired_cache = cacheError
         ? { error: cacheError.message }
         : { cleaned: cacheCount || 0, eligible: staleCount || 0, pruning: 'enabled' };
@@ -122,15 +122,15 @@ serve(async (req) => {
       : { redacted: redacted?.length || 0 };
 
     // 4. Log cleanup to audit
-    await supabase.from('data_audit_log').insert({
-      action_type: 'DELETE',
-      table_name: 'RETENTION_CLEANUP',
-      metadata: {
-        results,
-        run_at: new Date().toISOString(),
-        trigger: 'scheduled',
-      },
-    }).catch(() => {});
+    const auditError = await recordRetentionRun(supabase, results, new Date().toISOString());
+    if (auditError) {
+      // The clean-up above has run. Say so, and say that its record is missing.
+      console.error('Retention audit not written:', auditError);
+      return new Response(
+        JSON.stringify({ error: 'Retention audit not written', details: auditError, results }),
+        { status: 500, headers: { ...corsHeaders, 'Content-Type': 'application/json' } }
+      );
+    }
 
     return new Response(
       JSON.stringify({ success: true, results }),
