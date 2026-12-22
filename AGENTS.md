@@ -18,6 +18,8 @@ Read `NOW.md` first.
 
 Rules: `CLAUDE.md`, `project-documentation/AGENT_BRIEFING.md`.
 
+If Krish asks for work here, fold its closeout note in the same pull request, with `node .claude/hooks/harness-closeout.mjs --fold`. `main` requires checks, so the job that folds notes after a merge cannot push, and it turns `main` red.
+
 <!-- krish-canon:start release=v2026.11.23.2 sha=a8375f9ebd21 rendered=2026-11-24 -->
 ## Krish canon
 
