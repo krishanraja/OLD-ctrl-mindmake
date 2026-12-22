@@ -1,7 +1,7 @@
 ---
 repo: krishanraja/OLD-ctrl-mindmake
 product: CTRL by Mindmake (earlier app, retired)
-as_of: 2026-12-21
+as_of: 2026-12-22
 head: cba7302
 head_scope: canon sync after the OpenAI storage fix and the synthetic Brain lab
 lifecycle: archived
@@ -32,10 +32,11 @@ Angles a writer can use without asking Krish, each with its pointer:
 
 Objection it answers: "He talks about AI. Has he shipped anything a customer could pay for and kept it honest?" Here is the record, with its failures in the changelog. Never present it as a product someone can use today.
 
-## Where it is right now (as of 2026-12-21)
+## Where it is right now (as of 2026-12-22)
 
 <!-- north-star-state {"week_of":"2026-11-02","week_target":3,"current":0,"current_as_of":"2026-11-02","current_source":"Supabase ctrl: north_star_flywheel view (flywheel_users), read by Control Center","urgency":5,"urgency_reason":"under 40% of the week's target two weeks running (0% now)"} --> **North Star number: no push, because this product is retired.** The last reading was 0 flywheel leaders on 2 November 2026, against 3 for that week. It is kept as history. The number block still says `active`; only Krish can mark it paused.
 
+- The nightly paid documentation run is off in this retired repository, pushes to main are still validated, and pull request #434 is closed as out of date. The retention job is fixed on main; the running copy still fails after its clean-up and writes no audit record until it is deployed again. (2026-12-22)
 - **Retired.** The earlier CTRL stopped being served on 16 November 2026, and Krish excluded this repository from the fleet map on 24 November 2026. CTRL today is a different codebase at https://ctrl.mindmake.co.
 - **The old address is something else now.** `makeyourmindup.ai` serves the Make Your Mind Up publication (read 2026-12-21).
 - **Pricing is withdrawn.** The Free and $49 Edge Pro tiers in this repository are not on sale and are not CTRL's price today.
@@ -49,10 +50,9 @@ Objection it answers: "He talks about AI. Has he shipped anything a customer cou
 
 ## What is next and what is waiting on Krish
 
-- Next (2026-12-21): none while the repository is retired. Work restarts only if Krish reopens it.
+- Next (2026-12-22): Krish deploys cleanup-expired-data from main to the shared project, or turns its schedule off with the other jobs of this retired app. Nothing else is next while this repository is retired; work restarts only if Krish reopens it.
 - Left as they were: the unapplied-as-recorded migration `20261114120000`, the missing deployment readbacks for `video-radar-export` and PR #375, the product name question and the archive questions. They are listed in full in `docs/history/LOG.md` under 2026-12-21 and need no action while this is retired.
-- Open pull request on 2026-12-21: #434, a steward fallback from 20 November that failed its validator. It closes when a later steward run lands, or when Krish closes it.
-- North Star check (2026-12-21): recalibration proposed. The product is retired, so its number should be marked paused; Krish decides.
+- North Star check (2026-12-22): recalibration proposed. The product is retired, so its number should be marked paused; Krish decides.
 
 ## Read next
 
